@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #52c41a; /* 垃圾分类主题绿 */
+  --secondary-color: #1890ff; /* 辅助蓝色 */
+  --success-color: #52c41a;
+  --warning-color: #faad14;
+  --danger-color: #ff4d4f;
+  --bg-color: #f5f5f5;
+  --text-primary: #262626;
+  --text-secondary: #595959;
+}
+
